@@ -8,11 +8,12 @@ Tech4Code builds design-led web experiences and practical developer tools. Our f
 
 **UI Engineering** · **Web Quality** · **Motion Design** · **AI-Assisted Development**
 
-## Featured project
+## Featured projects
 
 | Project | Description |
 | :--- | :--- |
-| [Site-Audit-Engine](https://github.com/techfourcode/Site-Audit-Engine) | Website auditing and functional testing with Node.js, Express and Playwright. |
+| [Site Audit Engine](https://github.com/techfourcode/Site-Audit-Engine) | Open-source website auditing and opt-in functional testing: crawl, score, compare and export reports. |
+| [T4C MotionKit](https://github.com/techfourcode/t4c-motionkit) | 30 original, accessible UI motion studies and a portable AI skill. Native HTML, CSS and JavaScript; no runtime dependencies. |
 
 ## How we work
 
